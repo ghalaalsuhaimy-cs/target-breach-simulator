@@ -770,6 +770,7 @@ function begin() {
   story();
 }
 addEventListener('click', begin);
+  addEventListener('touchend', begin);
 addEventListener('keydown', e => {
   if (e.code === 'Space') begin();
   if (e.key.toLowerCase() === 'r' && ($('cEnd').style.opacity === '1' || $('cThanks').style.opacity === '1')) {   // اختيار ثاني
